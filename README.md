@@ -22,13 +22,13 @@ pip install -r requirements.txt
 ```
 
 Note: no need to re-run `./crosstests.py setup` after modifying a zerorpc language specific implementation,
-they are symlinked in the test environements for conveniance.
+they are symlinked in the test environments for conveniance.
 
 ## Directory structure
 
 A test must implement a server and client compatible with all other test servers and clients.
 
-The directoy structure of a test is:
+The directory structure of a test is:
  - testname/setup
  
 Any other files are ignored, for example the `python` test contains:
@@ -55,7 +55,7 @@ to save us from running `setup` before every test.
 A special `VERSION` is `default`, which means use whatever sensible `default`.
 
 For example, `python/setup` uses `VERSION` to choose which `python` interpreter version to use.
-If `default` it will use the executable `python` from the current environement else it will use `python-${VERSION}`.
+If `default` it will use the executable `python` from the current environment else it will use `python-${VERSION}`.
 
 `setup` must generate two executables: `server` and `client`, taking a zerorpc endpoint as unique parameter.
 Both `python` and `node` tests are generating small shell scripts stubs for `server` and `client` to run `server/client.{py/js}`
